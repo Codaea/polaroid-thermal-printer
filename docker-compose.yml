@@ -3,7 +3,7 @@ services:
     image: ghcr.io/tailscale/tailscale:latest
     container_name: tailscale
     environment:
-      - TS_AUTHKEY=tskey-auth-kgdGdFsfVv11CNTRL-FnHSouotRWYhgKXJ4RMnVYikSgwXjWzj5
+      - TS_AUTHKEY=${TS_AUTHKEY}
       - TS_STATE_DIR=/var/lib/tailscale
       - TS_HOSTNAME=polaroid-printer-sidecar
     volumes:
